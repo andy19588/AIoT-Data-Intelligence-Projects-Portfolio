@@ -1,0 +1,254 @@
+[
+  {
+    "regionName": "北部地區",
+    "dataDate": "2026-04-14",
+    "minT": 22,
+    "maxT": 31
+  },
+  {
+    "regionName": "北部地區",
+    "dataDate": "2026-04-15",
+    "minT": 22,
+    "maxT": 30
+  },
+  {
+    "regionName": "北部地區",
+    "dataDate": "2026-04-16",
+    "minT": 22,
+    "maxT": 29
+  },
+  {
+    "regionName": "北部地區",
+    "dataDate": "2026-04-17",
+    "minT": 22,
+    "maxT": 28
+  },
+  {
+    "regionName": "北部地區",
+    "dataDate": "2026-04-18",
+    "minT": 21,
+    "maxT": 28
+  },
+  {
+    "regionName": "北部地區",
+    "dataDate": "2026-04-19",
+    "minT": 20,
+    "maxT": 27
+  },
+  {
+    "regionName": "北部地區",
+    "dataDate": "2026-04-20",
+    "minT": 20,
+    "maxT": 27
+  },
+  {
+    "regionName": "中部地區",
+    "dataDate": "2026-04-14",
+    "minT": 21,
+    "maxT": 32
+  },
+  {
+    "regionName": "中部地區",
+    "dataDate": "2026-04-15",
+    "minT": 21,
+    "maxT": 32
+  },
+  {
+    "regionName": "中部地區",
+    "dataDate": "2026-04-16",
+    "minT": 22,
+    "maxT": 31
+  },
+  {
+    "regionName": "中部地區",
+    "dataDate": "2026-04-17",
+    "minT": 22,
+    "maxT": 30
+  },
+  {
+    "regionName": "中部地區",
+    "dataDate": "2026-04-18",
+    "minT": 22,
+    "maxT": 29
+  },
+  {
+    "regionName": "中部地區",
+    "dataDate": "2026-04-19",
+    "minT": 21,
+    "maxT": 28
+  },
+  {
+    "regionName": "中部地區",
+    "dataDate": "2026-04-20",
+    "minT": 21,
+    "maxT": 28
+  },
+  {
+    "regionName": "南部地區",
+    "dataDate": "2026-04-14",
+    "minT": 22,
+    "maxT": 32
+  },
+  {
+    "regionName": "南部地區",
+    "dataDate": "2026-04-15",
+    "minT": 23,
+    "maxT": 31
+  },
+  {
+    "regionName": "南部地區",
+    "dataDate": "2026-04-16",
+    "minT": 23,
+    "maxT": 31
+  },
+  {
+    "regionName": "南部地區",
+    "dataDate": "2026-04-17",
+    "minT": 23,
+    "maxT": 31
+  },
+  {
+    "regionName": "南部地區",
+    "dataDate": "2026-04-18",
+    "minT": 23,
+    "maxT": 31
+  },
+  {
+    "regionName": "南部地區",
+    "dataDate": "2026-04-19",
+    "minT": 23,
+    "maxT": 29
+  },
+  {
+    "regionName": "南部地區",
+    "dataDate": "2026-04-20",
+    "minT": 22,
+    "maxT": 29
+  },
+  {
+    "regionName": "東北部地區",
+    "dataDate": "2026-04-14",
+    "minT": 23,
+    "maxT": 29
+  },
+  {
+    "regionName": "東北部地區",
+    "dataDate": "2026-04-15",
+    "minT": 23,
+    "maxT": 28
+  },
+  {
+    "regionName": "東北部地區",
+    "dataDate": "2026-04-16",
+    "minT": 23,
+    "maxT": 26
+  },
+  {
+    "regionName": "東北部地區",
+    "dataDate": "2026-04-17",
+    "minT": 23,
+    "maxT": 26
+  },
+  {
+    "regionName": "東北部地區",
+    "dataDate": "2026-04-18",
+    "minT": 21,
+    "maxT": 25
+  },
+  {
+    "regionName": "東北部地區",
+    "dataDate": "2026-04-19",
+    "minT": 20,
+    "maxT": 25
+  },
+  {
+    "regionName": "東北部地區",
+    "dataDate": "2026-04-20",
+    "minT": 20,
+    "maxT": 25
+  },
+  {
+    "regionName": "東部地區",
+    "dataDate": "2026-04-14",
+    "minT": 23,
+    "maxT": 28
+  },
+  {
+    "regionName": "東部地區",
+    "dataDate": "2026-04-15",
+    "minT": 23,
+    "maxT": 28
+  },
+  {
+    "regionName": "東部地區",
+    "dataDate": "2026-04-16",
+    "minT": 23,
+    "maxT": 27
+  },
+  {
+    "regionName": "東部地區",
+    "dataDate": "2026-04-17",
+    "minT": 23,
+    "maxT": 27
+  },
+  {
+    "regionName": "東部地區",
+    "dataDate": "2026-04-18",
+    "minT": 22,
+    "maxT": 26
+  },
+  {
+    "regionName": "東部地區",
+    "dataDate": "2026-04-19",
+    "minT": 21,
+    "maxT": 25
+  },
+  {
+    "regionName": "東部地區",
+    "dataDate": "2026-04-20",
+    "minT": 22,
+    "maxT": 26
+  },
+  {
+    "regionName": "東南部地區",
+    "dataDate": "2026-04-14",
+    "minT": 23,
+    "maxT": 30
+  },
+  {
+    "regionName": "東南部地區",
+    "dataDate": "2026-04-15",
+    "minT": 23,
+    "maxT": 29
+  },
+  {
+    "regionName": "東南部地區",
+    "dataDate": "2026-04-16",
+    "minT": 23,
+    "maxT": 29
+  },
+  {
+    "regionName": "東南部地區",
+    "dataDate": "2026-04-17",
+    "minT": 23,
+    "maxT": 29
+  },
+  {
+    "regionName": "東南部地區",
+    "dataDate": "2026-04-18",
+    "minT": 23,
+    "maxT": 28
+  },
+  {
+    "regionName": "東南部地區",
+    "dataDate": "2026-04-19",
+    "minT": 22,
+    "maxT": 28
+  },
+  {
+    "regionName": "東南部地區",
+    "dataDate": "2026-04-20",
+    "minT": 22,
+    "maxT": 28
+  }
+]
